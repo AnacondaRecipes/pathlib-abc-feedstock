@@ -2,7 +2,7 @@
 {% set version = "0.5.2" %}
 
 package:
-  name: {{ name|lower }}
+  name: {{ name }}
   version: {{ version }}
 
 source:
@@ -53,16 +53,6 @@ about:
     These base classes are under active development. Once the base classes reach maturity,
     they will be made part of the Python standard library, and this package will continue
     to provide a backport for older Python releases.
-
-
-
-
-
-
-
-
-
-
 extra:
   recipe-maintainers:
     - kfot
